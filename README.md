@@ -15,6 +15,12 @@ https://vanisingla.github.io/task-manager-web-app/
 - Automatic update of task list on user interaction
 - Clean and simple user interface
 
+## Notifications
+This app uses browser notifications for task reminders.
+Due to browser and deployment limitations, notifications may not always appear reliably on hosted environments.
+
+To ensure a consistent experience, a fallback alert mechanism is included.
+
 ## Tech Stack
 
 - HTML
@@ -28,3 +34,4 @@ https://vanisingla.github.io/task-manager-web-app/
 - Using Local Storage for data persistence
 - Implementing time-based features using JavaScript
 - Working with Browser Notification API
+

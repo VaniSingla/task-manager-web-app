@@ -75,10 +75,12 @@ function addTodo() {
 
 function showNotification(taskName) {
   if (Notification.permission === "granted") {
+    
     new Notification(" Task Reminder", {
       body: `Task: ${taskName} is due now!`,
     });
   }
+  alert(`Task: ${taskName} is due now!`);
 }
 
 setInterval(() => {
@@ -93,8 +95,10 @@ setInterval(() => {
       todo.notified = true;
       updated=true;
     }
+    
   });
   if(updated){
   localStorage.setItem('todoList', JSON.stringify(todoList)) ;
   }
+  
 },1000);
